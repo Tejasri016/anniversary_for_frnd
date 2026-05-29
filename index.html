@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Happy Wedding Anniversary</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+</head>
+<body>
+
+    <!-- ========================= -->
+    <!-- LOADER -->
+    <!-- ========================= -->
+
+    <div id="loader">
+    
+        <div class="loader-content">
+            <h1>❤️</h1>
+            <p>Loading Beautiful Memories...</p>
+        </div>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- BACKGROUND MUSIC -->
+    <!-- ========================= -->
+     <audio id="introMusic"  loop>
+        <source src="https://res.cloudinary.com/dnvi0vxwa/video/upload/v1780054675/intro_jalp8j.mp3" type="audio/mp3">
+    </audio>
+
+    <audio id="bgMusic" loop>
+        <source src="https://res.cloudinary.com/dnvi0vxwa/video/upload/v1780044660/96_life_of_ram_flute_wsdsvs.mp3" type="audio/mp3">
+    </audio>
+    
+    <audio id="galleryMusic" loop>
+    <source src="https://res.cloudinary.com/dnvi0vxwa/video/upload/v1780054674/timeline_music_uwsgnf.mp3" type="audio/mp3">
+</audio>
+
+     <audio id="finalMusic" loop>
+        <source src="https://res.cloudinary.com/dnvi0vxwa/video/upload/v1780057881/final_tyt934.mp3" type="audio/mp3">
+    </audio>
+    
+     <audio id="fireworkSound" >
+        <source src="https://res.cloudinary.com/dnvi0vxwa/video/upload/v1780057360/dragon-studio-fireworks-07-419025_bpm62y.mp3" type="audio/mp3">
+    </audio>
+    
+
+
+    <!-- ========================= -->
+    <!-- CINEMATIC INTRO -->
+    <!-- ========================= -->
+
+    <section class="intro" id="intro">
+
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="https://res.cloudinary.com/dnvi0vxwa/video/upload/v1774582724/Screen_Recording_2026-03-27_090447_stlnbr.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class="intro-content">
+
+            <h3 data-aos="fade-up">
+                Every love story is beautiful...
+            </h3>
+
+            <h1 data-aos="zoom-in">
+                But theirs became a family
+            </h1>
+
+            <h2 data-aos="fade-up">
+                Happy Wedding Anniversary <br>
+                Amma & Nanna
+            </h2>
+
+            <button class="journey-btn">
+                Begin Their Journey ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- HERO SECTION -->
+    <!-- ========================= -->
+
+    <section class="hero" id="hero">
+
+        <div class="hero-image">
+
+    <img
+    src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049815/WhatsApp_Image_2026-05-29_at_3.33.35_PM_1_pznr8a.jpg"
+    class="wedding-photo">
+
+    <img
+    src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049816/WhatsApp_Image_2026-05-29_at_3.33.36_PM_gblmck.jpg"
+    class="current-photo">
+
+        </div>
+
+        <div class="hero-text" data-aos="fade-left">
+
+            <h1>23 Years Together</h1>
+
+            <p>
+                Two hearts, one beautiful journey,
+                countless unforgettable memories.
+            </p>
+
+            <h3>❤️ Amma  &  Nanna ❤️</h3>
+
+        </div>
+
+        <button class="next-btn"
+onclick="goToSection('timeline')">
+Our Journey ➜
+</button>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- LOVE STORY TIMELINE -->
+    <!-- ========================= -->
+
+    <section class="timeline" id="timeline">
+
+        <h1 class="section-title">
+            Our Beautiful Journey
+        </h1>
+
+        <div class="timeline-container">
+
+            <!-- ITEM 1 -->
+            <div class="timeline-item" data-aos="fade-right">
+
+                <div class="timeline-content">
+
+                    <h2>2004</h2>
+
+                    <h3>The Beginning</h3>
+
+                    <p>
+                        Two souls became one beautiful story.
+                    </p>
+
+                    <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049815/WhatsApp_Image_2026-05-29_at_3.33.35_PM_1_pznr8a.jpg" alt="">
+
+                </div>
+
+            </div>
+
+
+            <!-- ITEM 2 -->
+            <div class="timeline-item" data-aos="fade-left">
+
+                <div class="timeline-content">
+
+                    <h2>2008</h2>
+
+                    <h3>Family Began</h3>
+
+                    <p>
+                         The days that filled our home
+with laughter and love...
+                    </p>
+
+                    <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049815/WhatsApp_Image_2026-05-29_at_3.33.35_PM_2_s8k3em.jpg" alt="">
+
+                </div>
+
+            </div>
+
+
+            <!-- ITEM 3 -->
+            <div class="timeline-item" data-aos="fade-right">
+
+                <div class="timeline-content">
+
+                    <h2>2026</h2>
+
+                    <h3>Today & Forever</h3>
+
+                    <p>
+                       "Still together, stronger than ever".
+                    </p>
+
+                    <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049926/1_lrzy4s.jpg" alt="">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="next-wrapper">
+   <button class="next-btn" id="galleryBtn"
+   onclick="goToSection('gallery')">
+      View Memories 📸
+   </button>
+</div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- MEMORIES GALLERY -->
+    <!-- ========================= -->
+
+    <section class="gallery" id="gallery">
+
+        <h1 class="section-title">
+            Precious Memories
+        </h1>
+
+        <div class="gallery-container">
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049816/WhatsApp_Image_2026-05-29_at_3.33.36_PM_1_hwdtt7.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049816/WhatsApp_Image_2026-05-29_at_3.33.35_PM_hj6shm.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049816/WhatsApp_Image_2026-05-29_at_3.42.20_PM_svnwzt.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049816/WhatsApp_Image_2026-05-29_at_3.42.30_PM_brebfj.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049817/WhatsApp_Image_2026-05-29_at_3.42.32_PM_qpefp7.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049817/WhatsApp_Image_2026-05-29_at_3.42.25_PM_wyuhsl.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049926/1_lrzy4s.jpg" alt="">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://res.cloudinary.com/dnvi0vxwa/image/upload/v1780049816/WhatsApp_Image_2026-05-29_at_3.33.36_PM_gblmck.jpg" alt="">
+            </div>
+
+        </div>
+
+        <div class="next-wrapper">
+   <button class="next-btn"
+   onclick="goToSection('messages')">
+      Read Messages 💌
+   </button>
+</div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- CHILDREN MESSAGES -->
+    <!-- ========================= -->
+
+    <section class="messages" id="messages">
+
+        <h1 class="section-title">
+            Messages From The Heart
+        </h1>
+
+        <div class="message-container">
+
+            <div class="message-card" data-aos="zoom-in">
+
+                <p>
+                    Thank you for teaching us
+                    what true love really means.
+                </p>
+
+                <h3>— Your Loving Children ❤️</h3>
+
+            </div>
+
+
+            <div class="message-card" data-aos="zoom-in">
+
+                <p>
+                    Your love built the world
+                    we proudly call family.
+                </p>
+
+                <h3>— Forever Grateful ❤️</h3>
+
+            </div>
+
+        </div>
+ 
+        <div class="next-wrapper">
+   <button class="next-btn"
+   onclick="goToSection('celebration')">
+      Celebrate 🎉
+   </button>
+</div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- CELEBRATION SECTION -->
+    <!-- ========================= -->
+
+    <section class="celebration" id="celebration">
+
+        <h1>
+            Celebrate Together 🎉
+        </h1>
+
+        <button id="celebrateBtn">
+            Click To Celebrate
+        </button>
+
+        <canvas id="confetti"></canvas>
+
+        <div class="next-wrapper">
+   <button class="next-btn"
+onclick="goToFinalSection()">
+      Final Surprise ❤️
+</button>
+</div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- FINAL THANK YOU -->
+    <!-- ========================= -->
+
+    <section class="final-section" id="final-section">
+        
+        <div class="stars"></div>
+
+        <div class="final-content" id="typewriter">
+
+            <h1>
+                Thank You For Building A Beautiful World For Us ❤️
+            </h1>
+
+            <p>
+                Happy Wedding Anniversary 
+            </p>
+
+            <h2>
+                Amma & Nanna
+            </h2>
+             <h3 style="margin-top:30px;color:#D4AF37;">
+❤️ Forever Our Greatest Blessing ❤️
+</h3>
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- JS LIBRARIES -->
+    <!-- ========================= -->
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- MAIN JS -->
+    <script src="script.js"></script>
+   
+    <div id="memoryModal">
+
+    <span id="closeModal">×</span>
+
+    <img id="modalImage">
+
+</div>
+</body>
+</html>
